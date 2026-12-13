@@ -1,0 +1,352 @@
+[
+  {
+    "model": "Storage_Tall_Shelf_L1",
+    "category": "Storage",
+    "level": 1,
+    "level_color": "Level1_Blue",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 2.8,
+    "description": "Tall multi-tier warehouse shelving with uprights, back bracing and five shelf decks"
+  },
+  {
+    "model": "Storage_Tall_Shelf_L2",
+    "category": "Storage",
+    "level": 2,
+    "level_color": "Level2_Green",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 2.8,
+    "description": "Tall multi-tier warehouse shelving with uprights, back bracing and five shelf decks"
+  },
+  {
+    "model": "Storage_Tall_Shelf_L3",
+    "category": "Storage",
+    "level": 3,
+    "level_color": "Level3_Yellow",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 2.8,
+    "description": "Tall multi-tier warehouse shelving with uprights, back bracing and five shelf decks"
+  },
+  {
+    "model": "Storage_Tall_Shelf_L4",
+    "category": "Storage",
+    "level": 4,
+    "level_color": "Level4_Orange",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 2.8,
+    "description": "Tall multi-tier warehouse shelving with uprights, back bracing and five shelf decks"
+  },
+  {
+    "model": "Storage_Tall_Shelf_L5",
+    "category": "Storage",
+    "level": 5,
+    "level_color": "Level5_Purple",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 2.8,
+    "description": "Tall multi-tier warehouse shelving with uprights, back bracing and five shelf decks"
+  },
+  {
+    "model": "Butcher_Storage_L1",
+    "category": "Butcher",
+    "level": 1,
+    "level_color": "Level1_Blue",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.9,
+    "description": "Butcher storage rack with chilled-looking cabinet base and upper meat trays"
+  },
+  {
+    "model": "Butcher_Storage_L2",
+    "category": "Butcher",
+    "level": 2,
+    "level_color": "Level2_Green",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.9,
+    "description": "Butcher storage rack with chilled-looking cabinet base and upper meat trays"
+  },
+  {
+    "model": "Butcher_Storage_L3",
+    "category": "Butcher",
+    "level": 3,
+    "level_color": "Level3_Yellow",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.9,
+    "description": "Butcher storage rack with chilled-looking cabinet base and upper meat trays"
+  },
+  {
+    "model": "Butcher_Storage_L4",
+    "category": "Butcher",
+    "level": 4,
+    "level_color": "Level4_Orange",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.9,
+    "description": "Butcher storage rack with chilled-looking cabinet base and upper meat trays"
+  },
+  {
+    "model": "Butcher_Storage_L5",
+    "category": "Butcher",
+    "level": 5,
+    "level_color": "Level5_Purple",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.9,
+    "description": "Butcher storage rack with chilled-looking cabinet base and upper meat trays"
+  },
+  {
+    "model": "Butcher_Equipment_L1",
+    "category": "Butcher",
+    "level": 1,
+    "level_color": "Level1_Blue",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.25,
+    "description": "Butcher prep workstation with stainless worktop, cutting block and compact saw unit"
+  },
+  {
+    "model": "Butcher_Equipment_L2",
+    "category": "Butcher",
+    "level": 2,
+    "level_color": "Level2_Green",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.25,
+    "description": "Butcher prep workstation with stainless worktop, cutting block and compact saw unit"
+  },
+  {
+    "model": "Butcher_Equipment_L3",
+    "category": "Butcher",
+    "level": 3,
+    "level_color": "Level3_Yellow",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.25,
+    "description": "Butcher prep workstation with stainless worktop, cutting block and compact saw unit"
+  },
+  {
+    "model": "Butcher_Equipment_L4",
+    "category": "Butcher",
+    "level": 4,
+    "level_color": "Level4_Orange",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.25,
+    "description": "Butcher prep workstation with stainless worktop, cutting block and compact saw unit"
+  },
+  {
+    "model": "Butcher_Equipment_L5",
+    "category": "Butcher",
+    "level": 5,
+    "level_color": "Level5_Purple",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.25,
+    "description": "Butcher prep workstation with stainless worktop, cutting block and compact saw unit"
+  },
+  {
+    "model": "Bakery_Storage_L1",
+    "category": "Bakery",
+    "level": 1,
+    "level_color": "Level1_Blue",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 2.0,
+    "description": "Bakery tray storage rack with multiple slide-in baking sheet levels"
+  },
+  {
+    "model": "Bakery_Storage_L2",
+    "category": "Bakery",
+    "level": 2,
+    "level_color": "Level2_Green",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 2.0,
+    "description": "Bakery tray storage rack with multiple slide-in baking sheet levels"
+  },
+  {
+    "model": "Bakery_Storage_L3",
+    "category": "Bakery",
+    "level": 3,
+    "level_color": "Level3_Yellow",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 2.0,
+    "description": "Bakery tray storage rack with multiple slide-in baking sheet levels"
+  },
+  {
+    "model": "Bakery_Storage_L4",
+    "category": "Bakery",
+    "level": 4,
+    "level_color": "Level4_Orange",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 2.0,
+    "description": "Bakery tray storage rack with multiple slide-in baking sheet levels"
+  },
+  {
+    "model": "Bakery_Storage_L5",
+    "category": "Bakery",
+    "level": 5,
+    "level_color": "Level5_Purple",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 2.0,
+    "description": "Bakery tray storage rack with multiple slide-in baking sheet levels"
+  },
+  {
+    "model": "Bakery_Equipment_L1",
+    "category": "Bakery",
+    "level": 1,
+    "level_color": "Level1_Blue",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.55,
+    "description": "Bakery workstation with oven body, dark oven door and mixer bowl"
+  },
+  {
+    "model": "Bakery_Equipment_L2",
+    "category": "Bakery",
+    "level": 2,
+    "level_color": "Level2_Green",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.55,
+    "description": "Bakery workstation with oven body, dark oven door and mixer bowl"
+  },
+  {
+    "model": "Bakery_Equipment_L3",
+    "category": "Bakery",
+    "level": 3,
+    "level_color": "Level3_Yellow",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.55,
+    "description": "Bakery workstation with oven body, dark oven door and mixer bowl"
+  },
+  {
+    "model": "Bakery_Equipment_L4",
+    "category": "Bakery",
+    "level": 4,
+    "level_color": "Level4_Orange",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.55,
+    "description": "Bakery workstation with oven body, dark oven door and mixer bowl"
+  },
+  {
+    "model": "Bakery_Equipment_L5",
+    "category": "Bakery",
+    "level": 5,
+    "level_color": "Level5_Purple",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.55,
+    "description": "Bakery workstation with oven body, dark oven door and mixer bowl"
+  },
+  {
+    "model": "Deli_Storage_L1",
+    "category": "Deli",
+    "level": 1,
+    "level_color": "Level1_Blue",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.8,
+    "description": "Deli ingredient storage cabinet with upper bins and lower cupboard"
+  },
+  {
+    "model": "Deli_Storage_L2",
+    "category": "Deli",
+    "level": 2,
+    "level_color": "Level2_Green",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.8,
+    "description": "Deli ingredient storage cabinet with upper bins and lower cupboard"
+  },
+  {
+    "model": "Deli_Storage_L3",
+    "category": "Deli",
+    "level": 3,
+    "level_color": "Level3_Yellow",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.8,
+    "description": "Deli ingredient storage cabinet with upper bins and lower cupboard"
+  },
+  {
+    "model": "Deli_Storage_L4",
+    "category": "Deli",
+    "level": 4,
+    "level_color": "Level4_Orange",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.8,
+    "description": "Deli ingredient storage cabinet with upper bins and lower cupboard"
+  },
+  {
+    "model": "Deli_Storage_L5",
+    "category": "Deli",
+    "level": 5,
+    "level_color": "Level5_Purple",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.8,
+    "description": "Deli ingredient storage cabinet with upper bins and lower cupboard"
+  },
+  {
+    "model": "Deli_Equipment_L1",
+    "category": "Deli",
+    "level": 1,
+    "level_color": "Level1_Blue",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.55,
+    "description": "Deli prep counter with glass sneeze guard, slicer and serving surface"
+  },
+  {
+    "model": "Deli_Equipment_L2",
+    "category": "Deli",
+    "level": 2,
+    "level_color": "Level2_Green",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.55,
+    "description": "Deli prep counter with glass sneeze guard, slicer and serving surface"
+  },
+  {
+    "model": "Deli_Equipment_L3",
+    "category": "Deli",
+    "level": 3,
+    "level_color": "Level3_Yellow",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.55,
+    "description": "Deli prep counter with glass sneeze guard, slicer and serving surface"
+  },
+  {
+    "model": "Deli_Equipment_L4",
+    "category": "Deli",
+    "level": 4,
+    "level_color": "Level4_Orange",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.55,
+    "description": "Deli prep counter with glass sneeze guard, slicer and serving surface"
+  },
+  {
+    "model": "Deli_Equipment_L5",
+    "category": "Deli",
+    "level": 5,
+    "level_color": "Level5_Purple",
+    "footprint_x": 2,
+    "footprint_z": 1,
+    "height": 1.55,
+    "description": "Deli prep counter with glass sneeze guard, slicer and serving surface"
+  }
+]

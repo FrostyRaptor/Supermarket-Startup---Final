@@ -1,0 +1,36 @@
+model,category,level,level_color,footprint_x,footprint_z,height,description
+Storage_Tall_Shelf_L1,Storage,1,Level1_Blue,2,1,2.8,"Tall multi-tier warehouse shelving with uprights, back bracing and five shelf decks"
+Storage_Tall_Shelf_L2,Storage,2,Level2_Green,2,1,2.8,"Tall multi-tier warehouse shelving with uprights, back bracing and five shelf decks"
+Storage_Tall_Shelf_L3,Storage,3,Level3_Yellow,2,1,2.8,"Tall multi-tier warehouse shelving with uprights, back bracing and five shelf decks"
+Storage_Tall_Shelf_L4,Storage,4,Level4_Orange,2,1,2.8,"Tall multi-tier warehouse shelving with uprights, back bracing and five shelf decks"
+Storage_Tall_Shelf_L5,Storage,5,Level5_Purple,2,1,2.8,"Tall multi-tier warehouse shelving with uprights, back bracing and five shelf decks"
+Butcher_Storage_L1,Butcher,1,Level1_Blue,2,1,1.9,Butcher storage rack with chilled-looking cabinet base and upper meat trays
+Butcher_Storage_L2,Butcher,2,Level2_Green,2,1,1.9,Butcher storage rack with chilled-looking cabinet base and upper meat trays
+Butcher_Storage_L3,Butcher,3,Level3_Yellow,2,1,1.9,Butcher storage rack with chilled-looking cabinet base and upper meat trays
+Butcher_Storage_L4,Butcher,4,Level4_Orange,2,1,1.9,Butcher storage rack with chilled-looking cabinet base and upper meat trays
+Butcher_Storage_L5,Butcher,5,Level5_Purple,2,1,1.9,Butcher storage rack with chilled-looking cabinet base and upper meat trays
+Butcher_Equipment_L1,Butcher,1,Level1_Blue,2,1,1.25,"Butcher prep workstation with stainless worktop, cutting block and compact saw unit"
+Butcher_Equipment_L2,Butcher,2,Level2_Green,2,1,1.25,"Butcher prep workstation with stainless worktop, cutting block and compact saw unit"
+Butcher_Equipment_L3,Butcher,3,Level3_Yellow,2,1,1.25,"Butcher prep workstation with stainless worktop, cutting block and compact saw unit"
+Butcher_Equipment_L4,Butcher,4,Level4_Orange,2,1,1.25,"Butcher prep workstation with stainless worktop, cutting block and compact saw unit"
+Butcher_Equipment_L5,Butcher,5,Level5_Purple,2,1,1.25,"Butcher prep workstation with stainless worktop, cutting block and compact saw unit"
+Bakery_Storage_L1,Bakery,1,Level1_Blue,2,1,2.0,Bakery tray storage rack with multiple slide-in baking sheet levels
+Bakery_Storage_L2,Bakery,2,Level2_Green,2,1,2.0,Bakery tray storage rack with multiple slide-in baking sheet levels
+Bakery_Storage_L3,Bakery,3,Level3_Yellow,2,1,2.0,Bakery tray storage rack with multiple slide-in baking sheet levels
+Bakery_Storage_L4,Bakery,4,Level4_Orange,2,1,2.0,Bakery tray storage rack with multiple slide-in baking sheet levels
+Bakery_Storage_L5,Bakery,5,Level5_Purple,2,1,2.0,Bakery tray storage rack with multiple slide-in baking sheet levels
+Bakery_Equipment_L1,Bakery,1,Level1_Blue,2,1,1.55,"Bakery workstation with oven body, dark oven door and mixer bowl"
+Bakery_Equipment_L2,Bakery,2,Level2_Green,2,1,1.55,"Bakery workstation with oven body, dark oven door and mixer bowl"
+Bakery_Equipment_L3,Bakery,3,Level3_Yellow,2,1,1.55,"Bakery workstation with oven body, dark oven door and mixer bowl"
+Bakery_Equipment_L4,Bakery,4,Level4_Orange,2,1,1.55,"Bakery workstation with oven body, dark oven door and mixer bowl"
+Bakery_Equipment_L5,Bakery,5,Level5_Purple,2,1,1.55,"Bakery workstation with oven body, dark oven door and mixer bowl"
+Deli_Storage_L1,Deli,1,Level1_Blue,2,1,1.8,Deli ingredient storage cabinet with upper bins and lower cupboard
+Deli_Storage_L2,Deli,2,Level2_Green,2,1,1.8,Deli ingredient storage cabinet with upper bins and lower cupboard
+Deli_Storage_L3,Deli,3,Level3_Yellow,2,1,1.8,Deli ingredient storage cabinet with upper bins and lower cupboard
+Deli_Storage_L4,Deli,4,Level4_Orange,2,1,1.8,Deli ingredient storage cabinet with upper bins and lower cupboard
+Deli_Storage_L5,Deli,5,Level5_Purple,2,1,1.8,Deli ingredient storage cabinet with upper bins and lower cupboard
+Deli_Equipment_L1,Deli,1,Level1_Blue,2,1,1.55,"Deli prep counter with glass sneeze guard, slicer and serving surface"
+Deli_Equipment_L2,Deli,2,Level2_Green,2,1,1.55,"Deli prep counter with glass sneeze guard, slicer and serving surface"
+Deli_Equipment_L3,Deli,3,Level3_Yellow,2,1,1.55,"Deli prep counter with glass sneeze guard, slicer and serving surface"
+Deli_Equipment_L4,Deli,4,Level4_Orange,2,1,1.55,"Deli prep counter with glass sneeze guard, slicer and serving surface"
+Deli_Equipment_L5,Deli,5,Level5_Purple,2,1,1.55,"Deli prep counter with glass sneeze guard, slicer and serving surface"

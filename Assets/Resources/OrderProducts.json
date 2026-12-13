@@ -1,0 +1,70 @@
+{
+  "products": [
+    {
+      "id": "milk",
+      "name": "Milk",
+      "section": "General",
+      "orderPrice": 12.0,
+      "sellPrice": 22.0,
+      "baseDailyDemand": 16.0
+    },
+    {
+      "id": "soda",
+      "name": "Soda",
+      "section": "General",
+      "orderPrice": 8.0,
+      "sellPrice": 16.0,
+      "baseDailyDemand": 14.0
+    },
+    {
+      "id": "cereal",
+      "name": "Cereal",
+      "section": "General",
+      "orderPrice": 14.0,
+      "sellPrice": 26.0,
+      "baseDailyDemand": 10.0
+    },
+    {
+      "id": "raw_meat",
+      "name": "Raw Meat",
+      "section": "Butcher",
+      "orderPrice": 20.0,
+      "sellPrice": 0.0,
+      "baseDailyDemand": 0.0
+    },
+    {
+      "id": "raw_fish",
+      "name": "Raw Fish",
+      "section": "Butcher",
+      "orderPrice": 24.0,
+      "sellPrice": 0.0,
+      "baseDailyDemand": 0.0
+    },
+    {
+      "id": "flour",
+      "name": "Flour",
+      "section": "Bakery",
+      "orderPrice": 8.0,
+      "sellPrice": 0.0,
+      "baseDailyDemand": 0.0
+    },
+    {
+      "id": "beer",
+      "name": "Beer",
+      "section": "Alcohol",
+      "orderPrice": 18.0,
+      "sellPrice": 38.0,
+      "baseDailyDemand": 12.0,
+      "requiresLicense": true
+    },
+    {
+      "id": "wine",
+      "name": "Wine",
+      "section": "Alcohol",
+      "orderPrice": 40.0,
+      "sellPrice": 80.0,
+      "baseDailyDemand": 8.0,
+      "requiresLicense": true
+    }
+  ]
+}

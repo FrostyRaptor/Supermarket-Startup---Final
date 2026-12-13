@@ -1,0 +1,140 @@
+{
+  "sets": [
+    {
+      "id": "purchase_sections",
+      "title": "Purchase Sections",
+      "tasks": [
+        {
+          "id": "buy_butcher",
+          "type": "UnlockSection",
+          "target": "Butcher",
+          "title": "Open the Butcher",
+          "description": "Purchase the butcher section to sell meat and fish.",
+          "reward": 150
+        },
+        {
+          "id": "buy_bakery",
+          "type": "UnlockSection",
+          "target": "Bakery",
+          "title": "Open the Bakery",
+          "description": "Purchase the bakery section to bake and sell goods.",
+          "reward": 150
+        },
+        {
+          "id": "buy_deli",
+          "type": "UnlockSection",
+          "target": "Deli",
+          "title": "Open the Deli",
+          "description": "Purchase the deli section to prepare and sell meals.",
+          "reward": 150
+        },
+        {
+          "id": "buy_alcohol",
+          "type": "UnlockSection",
+          "target": "Alcohol",
+          "title": "Open Alcohol",
+          "description": "Purchase the alcohol section to sell beer and wine.",
+          "reward": 250
+        }
+      ]
+    },
+    {
+      "id": "upgrade_section_equipment",
+      "title": "Upgrade Section Equipment",
+      "tasks": [
+        {
+          "id": "upgrade_butcher_equipment",
+          "type": "FixedUpgradeLevel",
+          "target": "butcher_equipment",
+          "level": 5,
+          "title": "Upgrade the Butcher's Equipment",
+          "description": "Upgrade the Butcher's equipment to lvl 5.",
+          "reward": 5000
+        },
+        {
+          "id": "upgrade_bakery_equipment",
+          "type": "FixedUpgradeLevel",
+          "target": "bakery_equipment",
+          "level": 5,
+          "title": "Upgrade the Baker's Equipment",
+          "description": "Upgrade the Baker's equipment to lvl 5.",
+          "reward": 5000
+        },
+        {
+          "id": "upgrade_deli_equipment",
+          "type": "FixedUpgradeLevel",
+          "target": "deli_equipment",
+          "level": 5,
+          "title": "Upgrade the Deli's Equipment",
+          "description": "Upgrade the Deli's equipment to lvl 5.",
+          "reward": 5000
+        }
+      ]
+    },
+    {
+      "id": "upgrade_section_storage",
+      "title": "Upgrade Section Storage",
+      "tasks": [
+        {
+          "id": "upgrade_butcher_storage",
+          "type": "FixedUpgradeLevel",
+          "target": "butcher_storage",
+          "level": 5,
+          "title": "Upgrade the Butcher's Storage",
+          "description": "Upgrade the Butcher's storage to lvl 5.",
+          "reward": 5000
+        },
+        {
+          "id": "upgrade_bakery_storage",
+          "type": "FixedUpgradeLevel",
+          "target": "bakery_storage",
+          "level": 5,
+          "title": "Upgrade the Baker's Storage",
+          "description": "Upgrade the baker's storage to lvl 5.",
+          "reward": 5000
+        },
+        {
+          "id": "upgrade_deli_storage",
+          "type": "FixedUpgradeLevel",
+          "target": "deli_storage",
+          "level": 5,
+          "title": "Upgrade the Deli's Storage",
+          "description": "Upgrade the deli's storage to lvl 5.",
+          "reward": 5000
+        },
+        {
+          "id": "upgrade_alcohol_storage",
+          "type": "FixedUpgradeLevel",
+          "target": "alcohol_storage",
+          "level": 5,
+          "title": "Upgrade the Alcohol's Storage",
+          "description": "Upgrade the alcohol's storage to lvl 5.",
+          "reward": 5000
+        },
+        {
+          "id": "upgrade_storage_storage",
+          "type": "FixedUpgradeLevel",
+          "target": "storage_shelf_0",
+          "level": 5,
+          "title": "Upgrade the Storage's Shelves",
+          "description": "Upgrade the storage's Shelves to lvl 5.",
+          "reward": 5000
+        }
+      ]
+    },
+    {
+      "id": "free_play",
+      "title": "Free Play",
+      "tasks": [
+        {
+          "id": "last_as_long_as_you_can",
+          "type": "Never",
+          "target": "",
+          "title": "Last as long as you can",
+          "description": "Keep your supermarket running as long as possible.",
+          "reward": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2180 @@
+{
+  "version": 1,
+  "scene": "Assets/_Scenes/__Scene_0.unity",
+  "gridSize": {
+    "width": 96,
+    "height": 256
+  },
+  "items": [
+    {
+      "id": "obj_001",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 18,
+        "z": 84
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_002",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 26,
+        "z": 84
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_003",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 34,
+        "z": 84
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_004",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 42,
+        "z": 84
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_005",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 50,
+        "z": 84
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_006",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 58,
+        "z": 84
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_007",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 18,
+        "z": 102
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_008",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 26,
+        "z": 102
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_009",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 34,
+        "z": 102
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_010",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 42,
+        "z": 102
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_011",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 50,
+        "z": 102
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_012",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 58,
+        "z": 102
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_013",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 18,
+        "z": 120
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_014",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 26,
+        "z": 120
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_015",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 34,
+        "z": 120
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_016",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 42,
+        "z": 120
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_017",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 50,
+        "z": 120
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_018",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 58,
+        "z": 120
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_019",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 18,
+        "z": 138
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_020",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 26,
+        "z": 138
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_021",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 34,
+        "z": 138
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_022",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 42,
+        "z": 138
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_023",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 50,
+        "z": 138
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_024",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 58,
+        "z": 138
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_025",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 18,
+        "z": 156
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_026",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 26,
+        "z": 156
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_027",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 34,
+        "z": 156
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_028",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 42,
+        "z": 156
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_029",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 50,
+        "z": 156
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_030",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 58,
+        "z": 156
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_031",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 18,
+        "z": 174
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_032",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 26,
+        "z": 174
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_033",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 34,
+        "z": 174
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_034",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 42,
+        "z": 174
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_035",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 50,
+        "z": 174
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_036",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 58,
+        "z": 174
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_037",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 18,
+        "z": 192
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_038",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 26,
+        "z": 192
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_039",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 34,
+        "z": 192
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_040",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 42,
+        "z": 192
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_041",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 50,
+        "z": 192
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_042",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 20,
+        "z": 2
+      },
+      "size": {
+        "width": 4,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_043",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 25,
+        "z": 2
+      },
+      "size": {
+        "width": 4,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_044",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 30,
+        "z": 2
+      },
+      "size": {
+        "width": 4,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_045",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 35,
+        "z": 2
+      },
+      "size": {
+        "width": 4,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_046",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 40,
+        "z": 2
+      },
+      "size": {
+        "width": 4,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_047",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 45,
+        "z": 2
+      },
+      "size": {
+        "width": 4,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_048",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 50,
+        "z": 2
+      },
+      "size": {
+        "width": 4,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_049",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 55,
+        "z": 2
+      },
+      "size": {
+        "width": 4,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_050",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 6
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_051",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 11
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_052",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 16
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_053",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 21
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_054",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 26
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_055",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 31
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_056",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 36
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_057",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 41
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_058",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 46
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_059",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 51
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_060",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 56
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_061",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 61
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_062",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 66
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_063",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 71
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_064",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 76
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_065",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 81
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_066",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 86
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_067",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 91
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_068",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 96
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_069",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 101
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_070",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 106
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_071",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 111
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_072",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 116
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_073",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 121
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_074",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 126
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_075",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 131
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_076",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 136
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_077",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 141
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_078",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 146
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_079",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 151
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_080",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 156
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_081",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 161
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_082",
+      "prefabId": "freezer_6x3",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 52,
+        "z": 8
+      },
+      "size": {
+        "width": 6,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_083",
+      "prefabId": "freezer_6x3",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 52,
+        "z": 18
+      },
+      "size": {
+        "width": 6,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_084",
+      "prefabId": "freezer_6x3",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 52,
+        "z": 28
+      },
+      "size": {
+        "width": 6,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_085",
+      "prefabId": "freezer_6x3",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 52,
+        "z": 38
+      },
+      "size": {
+        "width": 6,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_086",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 46
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_087",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 49
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_088",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 52
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_089",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 55
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_090",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 58
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_091",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 61
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_092",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 64
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_093",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 67
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_094",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 70
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_095",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 73
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_096",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 2
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_097",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 5
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_098",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 8
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_099",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 11
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_100",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 14
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_101",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 17
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_102",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 20
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_103",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 23
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_104",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 26
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_105",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 29
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_106",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 32
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_107",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 35
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_108",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 38
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_109",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 41
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_110",
+      "prefabId": "checkout_lane_4x3",
+      "category": "checkout",
+      "gridOrigin": {
+        "x": 2,
+        "z": 72
+      },
+      "size": {
+        "width": 4,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_111",
+      "prefabId": "checkout_lane_4x3",
+      "category": "checkout",
+      "gridOrigin": {
+        "x": 2,
+        "z": 78
+      },
+      "size": {
+        "width": 4,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_112",
+      "prefabId": "checkout_lane_4x3",
+      "category": "checkout",
+      "gridOrigin": {
+        "x": 2,
+        "z": 84
+      },
+      "size": {
+        "width": 4,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_113",
+      "prefabId": "checkout_lane_4x3",
+      "category": "checkout",
+      "gridOrigin": {
+        "x": 2,
+        "z": 90
+      },
+      "size": {
+        "width": 4,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_114",
+      "prefabId": "checkout_lane_4x3",
+      "category": "checkout",
+      "gridOrigin": {
+        "x": 8,
+        "z": 72
+      },
+      "size": {
+        "width": 4,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_115",
+      "prefabId": "checkout_lane_4x3",
+      "category": "checkout",
+      "gridOrigin": {
+        "x": 8,
+        "z": 78
+      },
+      "size": {
+        "width": 4,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_116",
+      "prefabId": "checkout_lane_4x3",
+      "category": "checkout",
+      "gridOrigin": {
+        "x": 8,
+        "z": 84
+      },
+      "size": {
+        "width": 4,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_117",
+      "prefabId": "checkout_lane_4x3",
+      "category": "checkout",
+      "gridOrigin": {
+        "x": 8,
+        "z": 90
+      },
+      "size": {
+        "width": 4,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_118",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 76
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_119",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 80
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_120",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 84
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_121",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 88
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_122",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 92
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_123",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 96
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_124",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 100
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_125",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 104
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_126",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 108
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_127",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 112
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_128",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 116
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_129",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 120
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_130",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 124
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_131",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 128
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_132",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 132
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_133",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 136
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_134",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 140
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_135",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 144
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_136",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 148
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_137",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 152
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_138",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 156
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_139",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 160
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_140",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 164
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_141",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 168
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_142",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 216
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_143",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 220
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_144",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 224
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_145",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 228
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_146",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 232
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_147",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 236
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_148",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 240
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_149",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 244
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_195",
+      "prefabId": "gondola_16x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 20,
+        "z": 20
+      },
+      "size": {
+        "width": 16,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_196",
+      "prefabId": "gondola_16x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 20,
+        "z": 24
+      },
+      "size": {
+        "width": 16,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_197",
+      "prefabId": "gondola_16x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 20,
+        "z": 28
+      },
+      "size": {
+        "width": 16,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_198",
+      "prefabId": "gondola_16x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 20,
+        "z": 32
+      },
+      "size": {
+        "width": 16,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_199",
+      "prefabId": "gondola_16x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 20,
+        "z": 36
+      },
+      "size": {
+        "width": 16,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_200",
+      "prefabId": "gondola_16x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 20,
+        "z": 40
+      },
+      "size": {
+        "width": 16,
+        "depth": 2
+      },
+      "rotation": 0
+    }
+  ]
+}

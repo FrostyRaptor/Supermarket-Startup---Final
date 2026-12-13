@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6de58391b7ab04d9b9b9a183549f13a5, type: 3}
+  m_Name: PlaceableCatalog
+  m_EditorClassIdentifier: Supermarket.Runtime::Supermarket.Building.PlaceableCatalog
+  definitions:
+  - {fileID: 11400000, guid: 52bc07745bf3e4ba2871c7cc698bdec9, type: 2}
+  - {fileID: 11400000, guid: d78f3dbfa8e4e49f6b7ff6bb89e56f03, type: 2}
+  - {fileID: 11400000, guid: 932a79aaf5afa439896d20eda2a24202, type: 2}
+  - {fileID: 11400000, guid: ef4d012dd154d498f8f2de2ead0d823c, type: 2}
+  - {fileID: 11400000, guid: 9473f382f21f84deca11fc3281deaa6a, type: 2}
+  - {fileID: 11400000, guid: 8c15276e4296e419986968efdf2ce17b, type: 2}
+  - {fileID: 11400000, guid: 727ee976d326d44de8d6c3f8fc5c81ff, type: 2}
+  - {fileID: 11400000, guid: 4bb1a0856ac164c81990cc2166c14203, type: 2}
+  - {fileID: 11400000, guid: f146492a7ad8e4e93bf0fe3d834942ce, type: 2}

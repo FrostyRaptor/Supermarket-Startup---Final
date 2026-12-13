@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b08581589f2a4f28a33c9e5758e14ea, type: 3}
+  m_Name: Def_CheckoutLane_4x3
+  m_EditorClassIdentifier: Supermarket.Runtime::Supermarket.Building.PlaceableDefinition
+  id: checkout_lane_4x3
+  displayName: Checkout Lane 4x3
+  category: 0
+  prefab: {fileID: 7838269859905419148, guid: 8d49dd60065244b908fc5e462da3ed19, type: 3}
+  footprint: {x: 4, y: 3}
+  pivotOffset: {x: 0, y: 0, z: 0}
+  cost: 250
+  allowedArea: 1
+  rotatable: 1
+  icon: {fileID: 0}
+  upgradeProfile: {fileID: 11400000, guid: 2ca05d96fe49b4d668dd5158b2874cc6, type: 2}

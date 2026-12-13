@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63ecfa4cf0f014e469a32a56cec02bfa, type: 3}
+  m_Name: TD_employees
+  m_EditorClassIdentifier: Supermarket.Runtime::Supermarket.Tutorial.TutorialDefinition
+  tutorialId: tutorial.employees
+  displayName: Employees
+  trigger: 4
+  priority: 30
+  canSkip: 1
+  canReplay: 0
+  steps:
+  - stepId: employees.open
+    title: Employees
+    body: Open Store > Employees to manage your staff.
+    targetKey: 
+    targetKind: 0
+    completionMode: 1
+    completionKey: ui.employees.opened
+    prompt: 
+    showContinue: 0
+    autoAdvanceOnComplete: 1
+  - stepId: employees.roles
+    title: Hiring and Roles
+    body: Hire employees for checkout, unloading, stocking, and production sections.
+      Each role affects store operations.
+    targetKey: ui.employees.rows
+    targetKind: 1
+    completionMode: 0
+    completionKey: 
+    prompt: 
+    showContinue: 1
+    autoAdvanceOnComplete: 1
+  - stepId: employees.wages
+    title: Daily Wages
+    body: Each employee has a daily wage. Wages are automatically deducted from your
+      money at the end of each day, not when you hire.
+    targetKey: ui.employees.wages
+    targetKind: 1
+    completionMode: 0
+    completionKey: 
+    prompt: 
+    showContinue: 1
+    autoAdvanceOnComplete: 1
+  - stepId: employees.done
+    title: Payroll Planning
+    body: Keep enough cash to cover daily payroll when the day ends.
+    targetKey: 
+    targetKind: 0
+    completionMode: 0
+    completionKey: 
+    prompt: 
+    showContinue: 1
+    autoAdvanceOnComplete: 1

@@ -1,0 +1,9404 @@
+{
+  "version": 1,
+  "scene": "Assets/_Scenes/__Scene_0.unity",
+  "gridSize": {
+    "width": 96,
+    "height": 256
+  },
+  "items": [
+    {
+      "id": "obj_001",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 18,
+        "z": 84
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_002",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 26,
+        "z": 84
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_003",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 34,
+        "z": 84
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_004",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 42,
+        "z": 84
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_005",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 50,
+        "z": 84
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_006",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 58,
+        "z": 84
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_007",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 18,
+        "z": 102
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_008",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 26,
+        "z": 102
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_009",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 34,
+        "z": 102
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_010",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 42,
+        "z": 102
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_011",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 50,
+        "z": 102
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_012",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 58,
+        "z": 102
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_013",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 18,
+        "z": 120
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_014",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 26,
+        "z": 120
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_015",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 34,
+        "z": 120
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_016",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 42,
+        "z": 120
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_017",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 50,
+        "z": 120
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_018",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 58,
+        "z": 120
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_019",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 18,
+        "z": 138
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_020",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 26,
+        "z": 138
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_021",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 34,
+        "z": 138
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_022",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 42,
+        "z": 138
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_023",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 50,
+        "z": 138
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_024",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 58,
+        "z": 138
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_025",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 18,
+        "z": 156
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_026",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 26,
+        "z": 156
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_027",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 34,
+        "z": 156
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_028",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 42,
+        "z": 156
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_029",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 50,
+        "z": 156
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_030",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 58,
+        "z": 156
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_031",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 18,
+        "z": 174
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_032",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 26,
+        "z": 174
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_033",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 34,
+        "z": 174
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_034",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 42,
+        "z": 174
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_035",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 50,
+        "z": 174
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_036",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 58,
+        "z": 174
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_037",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 18,
+        "z": 192
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_038",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 26,
+        "z": 192
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_039",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 34,
+        "z": 192
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_040",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 42,
+        "z": 192
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_041",
+      "prefabId": "gondola_14x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 50,
+        "z": 192
+      },
+      "size": {
+        "width": 2,
+        "depth": 14
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_042",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 20,
+        "z": 2
+      },
+      "size": {
+        "width": 4,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_043",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 25,
+        "z": 2
+      },
+      "size": {
+        "width": 4,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_044",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 30,
+        "z": 2
+      },
+      "size": {
+        "width": 4,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_045",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 35,
+        "z": 2
+      },
+      "size": {
+        "width": 4,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_046",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 40,
+        "z": 2
+      },
+      "size": {
+        "width": 4,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_047",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 45,
+        "z": 2
+      },
+      "size": {
+        "width": 4,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_048",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 50,
+        "z": 2
+      },
+      "size": {
+        "width": 4,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_049",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 55,
+        "z": 2
+      },
+      "size": {
+        "width": 4,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_050",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 6
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_051",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 11
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_052",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 16
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_053",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 21
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_054",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 26
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_055",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 31
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_056",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 36
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_057",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 41
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_058",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 46
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_059",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 51
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_060",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 56
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_061",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 61
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_062",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 66
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_063",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 71
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_064",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 76
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_065",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 81
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_066",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 86
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_067",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 91
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_068",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 96
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_069",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 101
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_070",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 106
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_071",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 111
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_072",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 116
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_073",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 121
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_074",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 126
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_075",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 131
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_076",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 136
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_077",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 141
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_078",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 146
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_079",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 151
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_080",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 156
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_081",
+      "prefabId": "freezer_4x2",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 61,
+        "z": 161
+      },
+      "size": {
+        "width": 2,
+        "depth": 4
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_082",
+      "prefabId": "freezer_6x3",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 52,
+        "z": 8
+      },
+      "size": {
+        "width": 6,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_083",
+      "prefabId": "freezer_6x3",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 52,
+        "z": 18
+      },
+      "size": {
+        "width": 6,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_084",
+      "prefabId": "freezer_6x3",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 52,
+        "z": 28
+      },
+      "size": {
+        "width": 6,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_085",
+      "prefabId": "freezer_6x3",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 52,
+        "z": 38
+      },
+      "size": {
+        "width": 6,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_086",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 46
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_087",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 49
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_088",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 52
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_089",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 55
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_090",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 58
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_091",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 61
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_092",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 64
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_093",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 67
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_094",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 70
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_095",
+      "prefabId": "freezer_2x1",
+      "category": "freezer",
+      "gridOrigin": {
+        "x": 17,
+        "z": 73
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_096",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 2
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_097",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 5
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_098",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 8
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_099",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 11
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_100",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 14
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_101",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 17
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_102",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 20
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_103",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 23
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_104",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 26
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_105",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 29
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_106",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 32
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_107",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 35
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_108",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 38
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_109",
+      "prefabId": "counter_2x1",
+      "category": "counter",
+      "gridOrigin": {
+        "x": 17,
+        "z": 41
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_110",
+      "prefabId": "checkout_lane_4x3",
+      "category": "checkout",
+      "gridOrigin": {
+        "x": 2,
+        "z": 72
+      },
+      "size": {
+        "width": 4,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_111",
+      "prefabId": "checkout_lane_4x3",
+      "category": "checkout",
+      "gridOrigin": {
+        "x": 2,
+        "z": 78
+      },
+      "size": {
+        "width": 4,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_112",
+      "prefabId": "checkout_lane_4x3",
+      "category": "checkout",
+      "gridOrigin": {
+        "x": 2,
+        "z": 84
+      },
+      "size": {
+        "width": 4,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_113",
+      "prefabId": "checkout_lane_4x3",
+      "category": "checkout",
+      "gridOrigin": {
+        "x": 2,
+        "z": 90
+      },
+      "size": {
+        "width": 4,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_114",
+      "prefabId": "checkout_lane_4x3",
+      "category": "checkout",
+      "gridOrigin": {
+        "x": 8,
+        "z": 72
+      },
+      "size": {
+        "width": 4,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_115",
+      "prefabId": "checkout_lane_4x3",
+      "category": "checkout",
+      "gridOrigin": {
+        "x": 8,
+        "z": 78
+      },
+      "size": {
+        "width": 4,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_116",
+      "prefabId": "checkout_lane_4x3",
+      "category": "checkout",
+      "gridOrigin": {
+        "x": 8,
+        "z": 84
+      },
+      "size": {
+        "width": 4,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_117",
+      "prefabId": "checkout_lane_4x3",
+      "category": "checkout",
+      "gridOrigin": {
+        "x": 8,
+        "z": 90
+      },
+      "size": {
+        "width": 4,
+        "depth": 3
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_118",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 76
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_119",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 80
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_120",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 84
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_121",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 88
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_122",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 92
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_123",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 96
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_124",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 100
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_125",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 104
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_126",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 108
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_127",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 112
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_128",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 116
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_129",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 120
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_130",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 124
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_131",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 128
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_132",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 132
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_133",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 136
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_134",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 140
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_135",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 144
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_136",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 148
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_137",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 152
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_138",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 156
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_139",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 160
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_140",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 164
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_141",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 168
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_142",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 216
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_143",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 220
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_144",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 224
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_145",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 228
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_146",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 232
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_147",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 236
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_148",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 240
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_149",
+      "prefabId": "shelf_2x1",
+      "category": "shelf",
+      "gridOrigin": {
+        "x": 17,
+        "z": 244
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_150",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 2,
+        "z": 194
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_151",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 6,
+        "z": 194
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_152",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 10,
+        "z": 194
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_153",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 2,
+        "z": 196
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_154",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 6,
+        "z": 196
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_155",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 10,
+        "z": 196
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_156",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 2,
+        "z": 198
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_157",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 6,
+        "z": 198
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_158",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 10,
+        "z": 198
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_159",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 2,
+        "z": 200
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_160",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 6,
+        "z": 200
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_161",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 10,
+        "z": 200
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_162",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 2,
+        "z": 202
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_163",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 6,
+        "z": 202
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_164",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 10,
+        "z": 202
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_165",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 2,
+        "z": 204
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_166",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 6,
+        "z": 204
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_167",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 10,
+        "z": 204
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_168",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 2,
+        "z": 206
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_169",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 6,
+        "z": 206
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_170",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 10,
+        "z": 206
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_171",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 2,
+        "z": 210
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_172",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 6,
+        "z": 210
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_173",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 10,
+        "z": 210
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_174",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 2,
+        "z": 212
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_175",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 6,
+        "z": 212
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_176",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 10,
+        "z": 212
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_177",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 2,
+        "z": 214
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_178",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 6,
+        "z": 214
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_179",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 10,
+        "z": 214
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_195",
+      "prefabId": "gondola_16x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 20,
+        "z": 20
+      },
+      "size": {
+        "width": 16,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_196",
+      "prefabId": "gondola_16x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 20,
+        "z": 24
+      },
+      "size": {
+        "width": 16,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_197",
+      "prefabId": "gondola_16x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 20,
+        "z": 28
+      },
+      "size": {
+        "width": 16,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_198",
+      "prefabId": "gondola_16x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 20,
+        "z": 32
+      },
+      "size": {
+        "width": 16,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_199",
+      "prefabId": "gondola_16x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 20,
+        "z": 36
+      },
+      "size": {
+        "width": 16,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_200",
+      "prefabId": "gondola_16x2",
+      "category": "gondola",
+      "gridOrigin": {
+        "x": 20,
+        "z": 40
+      },
+      "size": {
+        "width": 16,
+        "depth": 2
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_201",
+      "prefabId": "bakery_storage_l1",
+      "category": "bakery_storage",
+      "gridOrigin": {
+        "x": 1,
+        "z": 18
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_202",
+      "prefabId": "bakery_storage_l1",
+      "category": "bakery_storage",
+      "gridOrigin": {
+        "x": 1,
+        "z": 22
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_203",
+      "prefabId": "bakery_storage_l1",
+      "category": "bakery_storage",
+      "gridOrigin": {
+        "x": 1,
+        "z": 26
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_204",
+      "prefabId": "bakery_storage_l1",
+      "category": "bakery_storage",
+      "gridOrigin": {
+        "x": 1,
+        "z": 30
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_205",
+      "prefabId": "bakery_storage_l1",
+      "category": "bakery_storage",
+      "gridOrigin": {
+        "x": 5,
+        "z": 18
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_206",
+      "prefabId": "bakery_storage_l1",
+      "category": "bakery_storage",
+      "gridOrigin": {
+        "x": 5,
+        "z": 22
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_207",
+      "prefabId": "bakery_storage_l1",
+      "category": "bakery_storage",
+      "gridOrigin": {
+        "x": 5,
+        "z": 26
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_208",
+      "prefabId": "bakery_storage_l1",
+      "category": "bakery_storage",
+      "gridOrigin": {
+        "x": 5,
+        "z": 30
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_209",
+      "prefabId": "bakery_storage_l1",
+      "category": "bakery_storage",
+      "gridOrigin": {
+        "x": 9,
+        "z": 18
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_210",
+      "prefabId": "bakery_storage_l1",
+      "category": "bakery_storage",
+      "gridOrigin": {
+        "x": 9,
+        "z": 22
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_211",
+      "prefabId": "bakery_storage_l1",
+      "category": "bakery_storage",
+      "gridOrigin": {
+        "x": 9,
+        "z": 26
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_212",
+      "prefabId": "bakery_storage_l1",
+      "category": "bakery_storage",
+      "gridOrigin": {
+        "x": 9,
+        "z": 30
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_213",
+      "prefabId": "bakery_storage_l1",
+      "category": "bakery_storage",
+      "gridOrigin": {
+        "x": 13,
+        "z": 18
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_214",
+      "prefabId": "bakery_storage_l1",
+      "category": "bakery_storage",
+      "gridOrigin": {
+        "x": 13,
+        "z": 22
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_215",
+      "prefabId": "bakery_storage_l1",
+      "category": "bakery_storage",
+      "gridOrigin": {
+        "x": 13,
+        "z": 26
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_216",
+      "prefabId": "bakery_storage_l1",
+      "category": "bakery_storage",
+      "gridOrigin": {
+        "x": 13,
+        "z": 30
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_217",
+      "prefabId": "bakery_equipment_l1",
+      "category": "bakery_equipment",
+      "gridOrigin": {
+        "x": 1,
+        "z": 5
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_218",
+      "prefabId": "bakery_equipment_l1",
+      "category": "bakery_equipment",
+      "gridOrigin": {
+        "x": 1,
+        "z": 9
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_219",
+      "prefabId": "bakery_equipment_l1",
+      "category": "bakery_equipment",
+      "gridOrigin": {
+        "x": 1,
+        "z": 13
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_220",
+      "prefabId": "bakery_equipment_l1",
+      "category": "bakery_equipment",
+      "gridOrigin": {
+        "x": 5,
+        "z": 5
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_221",
+      "prefabId": "bakery_equipment_l1",
+      "category": "bakery_equipment",
+      "gridOrigin": {
+        "x": 5,
+        "z": 9
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_222",
+      "prefabId": "bakery_equipment_l1",
+      "category": "bakery_equipment",
+      "gridOrigin": {
+        "x": 5,
+        "z": 13
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_223",
+      "prefabId": "bakery_equipment_l1",
+      "category": "bakery_equipment",
+      "gridOrigin": {
+        "x": 9,
+        "z": 5
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_224",
+      "prefabId": "bakery_equipment_l1",
+      "category": "bakery_equipment",
+      "gridOrigin": {
+        "x": 9,
+        "z": 9
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_225",
+      "prefabId": "bakery_equipment_l1",
+      "category": "bakery_equipment",
+      "gridOrigin": {
+        "x": 9,
+        "z": 13
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_226",
+      "prefabId": "bakery_equipment_l1",
+      "category": "bakery_equipment",
+      "gridOrigin": {
+        "x": 13,
+        "z": 5
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_227",
+      "prefabId": "bakery_equipment_l1",
+      "category": "bakery_equipment",
+      "gridOrigin": {
+        "x": 13,
+        "z": 9
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_228",
+      "prefabId": "bakery_equipment_l1",
+      "category": "bakery_equipment",
+      "gridOrigin": {
+        "x": 13,
+        "z": 13
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_229",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 2
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_230",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 6
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_231",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 10
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_232",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 14
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_233",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 18
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_234",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 22
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_235",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 70,
+        "z": 2
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_236",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 70,
+        "z": 6
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_237",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 70,
+        "z": 10
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_238",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 70,
+        "z": 14
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_239",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 70,
+        "z": 18
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_240",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 70,
+        "z": 22
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_241",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 75,
+        "z": 2
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_242",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 75,
+        "z": 6
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_243",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 75,
+        "z": 10
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_244",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 75,
+        "z": 14
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_245",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 75,
+        "z": 18
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_246",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 75,
+        "z": 22
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_247",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 80,
+        "z": 2
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_248",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 80,
+        "z": 6
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_249",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 80,
+        "z": 10
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_250",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 80,
+        "z": 14
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_251",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 80,
+        "z": 18
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_252",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 80,
+        "z": 22
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_253",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 2
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_254",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 6
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_255",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 10
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_256",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 14
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_257",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 18
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_258",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 22
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_259",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 90,
+        "z": 2
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_260",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 90,
+        "z": 6
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_261",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 90,
+        "z": 10
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_262",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 90,
+        "z": 14
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_263",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 90,
+        "z": 18
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_264",
+      "prefabId": "butcher_storage_l1",
+      "category": "butcher_storage",
+      "gridOrigin": {
+        "x": 90,
+        "z": 22
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_265",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 65,
+        "z": 34
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_266",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 65,
+        "z": 40
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_267",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 65,
+        "z": 46
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_268",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 65,
+        "z": 52
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_269",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 70,
+        "z": 34
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_270",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 70,
+        "z": 40
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_271",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 70,
+        "z": 46
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_272",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 70,
+        "z": 52
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_273",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 75,
+        "z": 34
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_274",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 75,
+        "z": 40
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_275",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 75,
+        "z": 46
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_276",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 75,
+        "z": 52
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_277",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 80,
+        "z": 34
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_278",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 80,
+        "z": 40
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_279",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 80,
+        "z": 46
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_280",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 80,
+        "z": 52
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_281",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 85,
+        "z": 34
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_282",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 85,
+        "z": 40
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_283",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 85,
+        "z": 46
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_284",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 85,
+        "z": 52
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_285",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 90,
+        "z": 34
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_286",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 90,
+        "z": 40
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_287",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 90,
+        "z": 46
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_288",
+      "prefabId": "butcher_equipment_l1",
+      "category": "butcher_equipment",
+      "gridOrigin": {
+        "x": 90,
+        "z": 52
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_289",
+      "prefabId": "deli_storage_l1",
+      "category": "deli_storage",
+      "gridOrigin": {
+        "x": 33,
+        "z": 50
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_290",
+      "prefabId": "deli_storage_l1",
+      "category": "deli_storage",
+      "gridOrigin": {
+        "x": 33,
+        "z": 54
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_291",
+      "prefabId": "deli_storage_l1",
+      "category": "deli_storage",
+      "gridOrigin": {
+        "x": 33,
+        "z": 58
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_292",
+      "prefabId": "deli_storage_l1",
+      "category": "deli_storage",
+      "gridOrigin": {
+        "x": 38,
+        "z": 50
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_293",
+      "prefabId": "deli_storage_l1",
+      "category": "deli_storage",
+      "gridOrigin": {
+        "x": 38,
+        "z": 54
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_294",
+      "prefabId": "deli_storage_l1",
+      "category": "deli_storage",
+      "gridOrigin": {
+        "x": 38,
+        "z": 58
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_295",
+      "prefabId": "deli_storage_l1",
+      "category": "deli_storage",
+      "gridOrigin": {
+        "x": 43,
+        "z": 50
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_296",
+      "prefabId": "deli_storage_l1",
+      "category": "deli_storage",
+      "gridOrigin": {
+        "x": 43,
+        "z": 54
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_297",
+      "prefabId": "deli_storage_l1",
+      "category": "deli_storage",
+      "gridOrigin": {
+        "x": 43,
+        "z": 58
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_298",
+      "prefabId": "deli_equipment_l1",
+      "category": "deli_equipment",
+      "gridOrigin": {
+        "x": 33,
+        "z": 66
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_299",
+      "prefabId": "deli_equipment_l1",
+      "category": "deli_equipment",
+      "gridOrigin": {
+        "x": 33,
+        "z": 70
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_300",
+      "prefabId": "deli_equipment_l1",
+      "category": "deli_equipment",
+      "gridOrigin": {
+        "x": 33,
+        "z": 74
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_301",
+      "prefabId": "deli_equipment_l1",
+      "category": "deli_equipment",
+      "gridOrigin": {
+        "x": 38,
+        "z": 66
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_302",
+      "prefabId": "deli_equipment_l1",
+      "category": "deli_equipment",
+      "gridOrigin": {
+        "x": 38,
+        "z": 70
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_303",
+      "prefabId": "deli_equipment_l1",
+      "category": "deli_equipment",
+      "gridOrigin": {
+        "x": 38,
+        "z": 74
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_304",
+      "prefabId": "deli_equipment_l1",
+      "category": "deli_equipment",
+      "gridOrigin": {
+        "x": 43,
+        "z": 66
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_305",
+      "prefabId": "deli_equipment_l1",
+      "category": "deli_equipment",
+      "gridOrigin": {
+        "x": 43,
+        "z": 70
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_306",
+      "prefabId": "deli_equipment_l1",
+      "category": "deli_equipment",
+      "gridOrigin": {
+        "x": 43,
+        "z": 74
+      },
+      "size": {
+        "width": 2,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_307",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 66
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_308",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 69
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_309",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 72
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_310",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 75
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_311",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 78
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_312",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 81
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_313",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 84
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_314",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 87
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_315",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 90
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_316",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 93
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_317",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 96
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_318",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 99
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_319",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 102
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_320",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 105
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_321",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 108
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_322",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 111
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_323",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 114
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_324",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 117
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_325",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 120
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_326",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 123
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_327",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 126
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_328",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 129
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_329",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 132
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_330",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 135
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_331",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 138
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_332",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 141
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_333",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 144
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_334",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 147
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_335",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 150
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_336",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 153
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_337",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 156
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_338",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 159
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_339",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 162
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_340",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 165
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_341",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 168
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_342",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 171
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_343",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 174
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_344",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 177
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_345",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 180
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_346",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 183
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_347",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 186
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_348",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 189
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_349",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 192
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_350",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 195
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_351",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 198
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_352",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 201
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_353",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 65,
+        "z": 204
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_370",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 66
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_371",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 69
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_372",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 72
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_373",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 75
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_374",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 78
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_375",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 81
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_376",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 84
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_377",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 87
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_378",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 90
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_379",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 93
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_380",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 96
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_381",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 99
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_382",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 102
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_383",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 105
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_384",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 108
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_385",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 111
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_386",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 114
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_387",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 117
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_388",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 120
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_389",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 123
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_390",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 126
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_391",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 129
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_392",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 132
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_393",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 135
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_394",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 138
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_395",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 141
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_396",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 144
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_397",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 147
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_398",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 150
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_399",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 153
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_400",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 156
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_401",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 159
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_402",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 162
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_403",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 165
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_404",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 168
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_405",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 171
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_406",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 174
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_407",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 177
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_408",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 180
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_409",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 183
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_410",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 186
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_411",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 189
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_412",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 192
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_413",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 195
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_414",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 198
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_415",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 201
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_416",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 69,
+        "z": 204
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_433",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 66
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_434",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 69
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_435",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 72
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_436",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 75
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_437",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 78
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_438",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 81
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_439",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 84
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_440",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 87
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_441",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 90
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_442",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 93
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_443",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 96
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_444",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 99
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_445",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 102
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_446",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 105
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_447",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 108
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_448",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 111
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_449",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 114
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_450",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 117
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_451",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 120
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_452",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 123
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_453",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 126
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_454",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 129
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_455",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 132
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_456",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 135
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_457",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 138
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_458",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 141
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_459",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 144
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_460",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 147
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_461",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 150
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_462",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 153
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_463",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 156
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_464",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 159
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_465",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 162
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_466",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 165
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_467",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 168
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_468",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 171
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_469",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 174
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_470",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 177
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_471",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 180
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_472",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 183
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_473",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 186
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_474",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 189
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_475",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 192
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_476",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 195
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_477",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 198
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_478",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 201
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_479",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 73,
+        "z": 204
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_496",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 66
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_497",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 69
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_498",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 72
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_499",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 75
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_500",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 78
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_501",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 81
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_502",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 84
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_503",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 87
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_504",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 90
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_505",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 93
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_506",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 96
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_507",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 99
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_508",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 102
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_509",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 105
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_510",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 108
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_511",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 111
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_512",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 114
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_513",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 117
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_514",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 120
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_515",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 123
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_516",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 126
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_517",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 129
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_518",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 132
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_519",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 135
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_520",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 138
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_521",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 141
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_522",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 144
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_523",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 147
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_524",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 150
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_525",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 153
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_526",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 156
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_527",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 159
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_528",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 162
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_529",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 165
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_530",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 168
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_531",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 171
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_532",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 174
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_533",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 177
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_534",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 180
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_535",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 183
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_536",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 186
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_537",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 189
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_538",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 192
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_539",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 195
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_540",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 198
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_541",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 201
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_542",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 77,
+        "z": 204
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_559",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 66
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_560",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 69
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_561",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 72
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_562",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 75
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_563",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 78
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_564",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 81
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_565",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 84
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_566",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 87
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_567",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 90
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_568",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 93
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_569",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 96
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_570",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 99
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_571",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 102
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_572",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 105
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_573",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 108
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_574",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 111
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_575",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 114
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_576",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 117
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_577",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 120
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_578",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 123
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_579",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 126
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_580",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 129
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_581",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 132
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_582",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 135
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_583",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 138
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_584",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 141
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_585",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 144
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_586",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 147
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_587",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 150
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_588",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 153
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_589",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 156
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_590",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 159
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_591",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 162
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_592",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 165
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_593",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 168
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_594",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 171
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_595",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 174
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_596",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 177
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_597",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 180
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_598",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 183
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_599",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 186
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_600",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 189
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_601",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 192
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_602",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 195
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_603",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 198
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_604",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 201
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_605",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 81,
+        "z": 204
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_622",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 66
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_623",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 69
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_624",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 72
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_625",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 75
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_626",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 78
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_627",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 81
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_628",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 84
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_629",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 87
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_630",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 90
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_631",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 93
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_632",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 96
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_633",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 99
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_634",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 102
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_635",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 105
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_636",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 108
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_637",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 111
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_638",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 114
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_639",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 117
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_640",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 120
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_641",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 123
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_642",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 126
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_643",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 129
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_644",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 132
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_645",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 135
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_646",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 138
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_647",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 141
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_648",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 144
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_649",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 147
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_650",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 150
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_651",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 153
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_652",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 156
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_653",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 159
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_654",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 162
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_655",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 165
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_656",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 168
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_657",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 171
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_658",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 174
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_659",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 177
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_660",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 180
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_661",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 183
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_662",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 186
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_663",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 189
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_664",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 192
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_665",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 195
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_666",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 198
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_667",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 201
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_668",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 85,
+        "z": 204
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_685",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 66
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_686",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 69
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_687",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 72
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_688",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 75
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_689",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 78
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_690",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 81
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_691",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 84
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_692",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 87
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_693",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 90
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_694",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 93
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_695",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 96
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_696",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 99
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_697",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 102
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_698",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 105
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_699",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 108
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_700",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 111
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_701",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 114
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_702",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 117
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_703",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 120
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_704",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 123
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_705",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 126
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_706",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 129
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_707",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 132
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_708",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 135
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_709",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 138
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_710",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 141
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_711",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 144
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_712",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 147
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_713",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 150
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_714",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 153
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_715",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 156
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_716",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 159
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_717",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 162
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_718",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 165
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_719",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 168
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_720",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 171
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_721",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 174
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_722",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 177
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_723",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 180
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_724",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 183
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_725",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 186
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_726",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 189
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_727",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 192
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_728",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 195
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_729",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 198
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_730",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 201
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_731",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 89,
+        "z": 204
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_748",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 66
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_749",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 69
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_750",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 72
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_751",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 75
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_752",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 78
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_753",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 81
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_754",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 84
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_755",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 87
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_756",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 90
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_757",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 93
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_758",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 96
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_759",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 99
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_760",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 102
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_761",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 105
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_762",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 108
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_763",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 111
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_764",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 114
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_765",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 117
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_766",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 120
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_767",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 123
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_768",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 126
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_769",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 129
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_770",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 132
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_771",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 135
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_772",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 138
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_773",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 141
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_774",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 144
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_775",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 147
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_776",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 150
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_777",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 153
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_778",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 156
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_779",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 159
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_780",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 162
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_781",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 165
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_782",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 168
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_783",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 171
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_784",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 174
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_785",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 177
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_786",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 180
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_787",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 183
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_788",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 186
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_789",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 189
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_790",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 192
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_791",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 195
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_792",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 198
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_793",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 201
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_794",
+      "prefabId": "storage_tall_shelf_l1",
+      "category": "storage",
+      "gridOrigin": {
+        "x": 93,
+        "z": 204
+      },
+      "size": {
+        "width": 1,
+        "depth": 2
+      },
+      "rotation": 90
+    },
+    {
+      "id": "obj_871",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 2,
+        "z": 208
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_872",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 6,
+        "z": 208
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_873",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 2,
+        "z": 224
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    },
+    {
+      "id": "obj_874",
+      "prefabId": "alcohol_shelf_l1",
+      "category": "alcohol_storage",
+      "gridOrigin": {
+        "x": 6,
+        "z": 224
+      },
+      "size": {
+        "width": 1,
+        "depth": 1
+      },
+      "rotation": 0
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30a29ac49d16d4402ae9f46c265a335b, type: 3}
+  m_Name: UP_AlcoholStorage
+  m_EditorClassIdentifier: Supermarket.Runtime::Supermarket.Config.UpgradeProfile
+  id: alcoholstorage
+  displayName: Alcohol Storage
+  capacityByLevel: 080000000c000000120000001a00000024000000
+  upgradeCostByLevel: 00000000dc00000090010000bc0200004c040000
+  efficiencyByLevel:
+  - 1
+  - 1
+  - 1
+  - 1
+  - 1
+  yieldByLevel: 0100000001000000010000000100000001000000
+  levelMaterials:
+  - {fileID: 2100000, guid: b1a44c613a992414b8eba80bc1514544, type: 2}
+  - {fileID: 2100000, guid: afcbfecbdb815413cb0bb7c634d4090e, type: 2}
+  - {fileID: 2100000, guid: 5f040cb0986d04ab69ff9ee8f698a155, type: 2}
+  - {fileID: 2100000, guid: 420e8085a8eb14519b64b4c81c1468c3, type: 2}
+  - {fileID: 2100000, guid: c0b8b1e91affb40dda4f70062d3518b5, type: 2}

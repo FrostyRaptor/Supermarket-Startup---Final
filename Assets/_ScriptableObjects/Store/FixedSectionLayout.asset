@@ -1,0 +1,3111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46e3e5f2110bb4915bc1e1e014baee17, type: 3}
+  m_Name: FixedSectionLayout
+  m_EditorClassIdentifier: Supermarket.Runtime::Supermarket.Building.FixedSectionLayout
+  entries:
+  - id: obj_150
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -5.5, y: 0.75, z: 186.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_151
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -1.5, y: 0.75, z: 186.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_152
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: 2.5, y: 0.75, z: 186.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_153
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -5.5, y: 0.75, z: 188.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_154
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -1.5, y: 0.75, z: 188.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_155
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: 2.5, y: 0.75, z: 188.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_156
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -5.5, y: 0.75, z: 190.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_157
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -1.5, y: 0.75, z: 190.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_158
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: 2.5, y: 0.75, z: 190.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_159
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -5.5, y: 0.75, z: 192.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_160
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -1.5, y: 0.75, z: 192.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_161
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: 2.5, y: 0.75, z: 192.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_162
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -5.5, y: 0.75, z: 194.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_163
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -1.5, y: 0.75, z: 194.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_164
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: 2.5, y: 0.75, z: 194.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_165
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -5.5, y: 0.75, z: 196.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_166
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -1.5, y: 0.75, z: 196.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_167
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: 2.5, y: 0.75, z: 196.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_168
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -5.5, y: 0.75, z: 198.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_169
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -1.5, y: 0.75, z: 198.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_170
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: 2.5, y: 0.75, z: 198.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_171
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -5.5, y: 0.75, z: 202.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_172
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -1.5, y: 0.75, z: 202.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_173
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: 2.5, y: 0.75, z: 202.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_174
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -5.5, y: 0.75, z: 204.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_175
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -1.5, y: 0.75, z: 204.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_176
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: 2.5, y: 0.75, z: 204.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_177
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -5.5, y: 0.75, z: 206.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_178
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -1.5, y: 0.75, z: 206.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_179
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: 2.5, y: 0.75, z: 206.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_201
+    section: 3
+    prefab: {fileID: 4456440175234567228, guid: 5692be91367604151a59471c2c1f2f78, type: 3}
+    position: {x: -6, y: 0.75, z: 10.5}
+    yaw: 0
+    upgradeKey: bakery_storage
+  - id: obj_202
+    section: 3
+    prefab: {fileID: 4456440175234567228, guid: 5692be91367604151a59471c2c1f2f78, type: 3}
+    position: {x: -6, y: 0.75, z: 14.5}
+    yaw: 0
+    upgradeKey: bakery_storage
+  - id: obj_203
+    section: 3
+    prefab: {fileID: 4456440175234567228, guid: 5692be91367604151a59471c2c1f2f78, type: 3}
+    position: {x: -6, y: 0.75, z: 18.5}
+    yaw: 0
+    upgradeKey: bakery_storage
+  - id: obj_204
+    section: 3
+    prefab: {fileID: 4456440175234567228, guid: 5692be91367604151a59471c2c1f2f78, type: 3}
+    position: {x: -6, y: 0.75, z: 22.5}
+    yaw: 0
+    upgradeKey: bakery_storage
+  - id: obj_205
+    section: 3
+    prefab: {fileID: 4456440175234567228, guid: 5692be91367604151a59471c2c1f2f78, type: 3}
+    position: {x: -2, y: 0.75, z: 10.5}
+    yaw: 0
+    upgradeKey: bakery_storage
+  - id: obj_206
+    section: 3
+    prefab: {fileID: 4456440175234567228, guid: 5692be91367604151a59471c2c1f2f78, type: 3}
+    position: {x: -2, y: 0.75, z: 14.5}
+    yaw: 0
+    upgradeKey: bakery_storage
+  - id: obj_207
+    section: 3
+    prefab: {fileID: 4456440175234567228, guid: 5692be91367604151a59471c2c1f2f78, type: 3}
+    position: {x: -2, y: 0.75, z: 18.5}
+    yaw: 0
+    upgradeKey: bakery_storage
+  - id: obj_208
+    section: 3
+    prefab: {fileID: 4456440175234567228, guid: 5692be91367604151a59471c2c1f2f78, type: 3}
+    position: {x: -2, y: 0.75, z: 22.5}
+    yaw: 0
+    upgradeKey: bakery_storage
+  - id: obj_209
+    section: 3
+    prefab: {fileID: 4456440175234567228, guid: 5692be91367604151a59471c2c1f2f78, type: 3}
+    position: {x: 2, y: 0.75, z: 10.5}
+    yaw: 0
+    upgradeKey: bakery_storage
+  - id: obj_210
+    section: 3
+    prefab: {fileID: 4456440175234567228, guid: 5692be91367604151a59471c2c1f2f78, type: 3}
+    position: {x: 2, y: 0.75, z: 14.5}
+    yaw: 0
+    upgradeKey: bakery_storage
+  - id: obj_211
+    section: 3
+    prefab: {fileID: 4456440175234567228, guid: 5692be91367604151a59471c2c1f2f78, type: 3}
+    position: {x: 2, y: 0.75, z: 18.5}
+    yaw: 0
+    upgradeKey: bakery_storage
+  - id: obj_212
+    section: 3
+    prefab: {fileID: 4456440175234567228, guid: 5692be91367604151a59471c2c1f2f78, type: 3}
+    position: {x: 2, y: 0.75, z: 22.5}
+    yaw: 0
+    upgradeKey: bakery_storage
+  - id: obj_213
+    section: 3
+    prefab: {fileID: 4456440175234567228, guid: 5692be91367604151a59471c2c1f2f78, type: 3}
+    position: {x: 6, y: 0.75, z: 10.5}
+    yaw: 0
+    upgradeKey: bakery_storage
+  - id: obj_214
+    section: 3
+    prefab: {fileID: 4456440175234567228, guid: 5692be91367604151a59471c2c1f2f78, type: 3}
+    position: {x: 6, y: 0.75, z: 14.5}
+    yaw: 0
+    upgradeKey: bakery_storage
+  - id: obj_215
+    section: 3
+    prefab: {fileID: 4456440175234567228, guid: 5692be91367604151a59471c2c1f2f78, type: 3}
+    position: {x: 6, y: 0.75, z: 18.5}
+    yaw: 0
+    upgradeKey: bakery_storage
+  - id: obj_216
+    section: 3
+    prefab: {fileID: 4456440175234567228, guid: 5692be91367604151a59471c2c1f2f78, type: 3}
+    position: {x: 6, y: 0.75, z: 22.5}
+    yaw: 0
+    upgradeKey: bakery_storage
+  - id: obj_217
+    section: 3
+    prefab: {fileID: 2925323429673430502, guid: 43d3af3ce25f34ea3a3cf1adebb7407f, type: 3}
+    position: {x: -6, y: 0.75, z: -2.5}
+    yaw: 0
+    upgradeKey: bakery_equipment
+  - id: obj_218
+    section: 3
+    prefab: {fileID: 2925323429673430502, guid: 43d3af3ce25f34ea3a3cf1adebb7407f, type: 3}
+    position: {x: -6, y: 0.75, z: 1.5}
+    yaw: 0
+    upgradeKey: bakery_equipment
+  - id: obj_219
+    section: 3
+    prefab: {fileID: 2925323429673430502, guid: 43d3af3ce25f34ea3a3cf1adebb7407f, type: 3}
+    position: {x: -6, y: 0.75, z: 5.5}
+    yaw: 0
+    upgradeKey: bakery_equipment
+  - id: obj_220
+    section: 3
+    prefab: {fileID: 2925323429673430502, guid: 43d3af3ce25f34ea3a3cf1adebb7407f, type: 3}
+    position: {x: -2, y: 0.75, z: -2.5}
+    yaw: 0
+    upgradeKey: bakery_equipment
+  - id: obj_221
+    section: 3
+    prefab: {fileID: 2925323429673430502, guid: 43d3af3ce25f34ea3a3cf1adebb7407f, type: 3}
+    position: {x: -2, y: 0.75, z: 1.5}
+    yaw: 0
+    upgradeKey: bakery_equipment
+  - id: obj_222
+    section: 3
+    prefab: {fileID: 2925323429673430502, guid: 43d3af3ce25f34ea3a3cf1adebb7407f, type: 3}
+    position: {x: -2, y: 0.75, z: 5.5}
+    yaw: 0
+    upgradeKey: bakery_equipment
+  - id: obj_223
+    section: 3
+    prefab: {fileID: 2925323429673430502, guid: 43d3af3ce25f34ea3a3cf1adebb7407f, type: 3}
+    position: {x: 2, y: 0.75, z: -2.5}
+    yaw: 0
+    upgradeKey: bakery_equipment
+  - id: obj_224
+    section: 3
+    prefab: {fileID: 2925323429673430502, guid: 43d3af3ce25f34ea3a3cf1adebb7407f, type: 3}
+    position: {x: 2, y: 0.75, z: 1.5}
+    yaw: 0
+    upgradeKey: bakery_equipment
+  - id: obj_225
+    section: 3
+    prefab: {fileID: 2925323429673430502, guid: 43d3af3ce25f34ea3a3cf1adebb7407f, type: 3}
+    position: {x: 2, y: 0.75, z: 5.5}
+    yaw: 0
+    upgradeKey: bakery_equipment
+  - id: obj_226
+    section: 3
+    prefab: {fileID: 2925323429673430502, guid: 43d3af3ce25f34ea3a3cf1adebb7407f, type: 3}
+    position: {x: 6, y: 0.75, z: -2.5}
+    yaw: 0
+    upgradeKey: bakery_equipment
+  - id: obj_227
+    section: 3
+    prefab: {fileID: 2925323429673430502, guid: 43d3af3ce25f34ea3a3cf1adebb7407f, type: 3}
+    position: {x: 6, y: 0.75, z: 1.5}
+    yaw: 0
+    upgradeKey: bakery_equipment
+  - id: obj_228
+    section: 3
+    prefab: {fileID: 2925323429673430502, guid: 43d3af3ce25f34ea3a3cf1adebb7407f, type: 3}
+    position: {x: 6, y: 0.75, z: 5.5}
+    yaw: 0
+    upgradeKey: bakery_equipment
+  - id: obj_229
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 58, y: 0.75, z: -5.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_230
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 58, y: 0.75, z: -1.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_231
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 58, y: 0.75, z: 2.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_232
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 58, y: 0.75, z: 6.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_233
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 58, y: 0.75, z: 10.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_234
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 58, y: 0.75, z: 14.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_235
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 63, y: 0.75, z: -5.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_236
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 63, y: 0.75, z: -1.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_237
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 63, y: 0.75, z: 2.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_238
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 63, y: 0.75, z: 6.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_239
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 63, y: 0.75, z: 10.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_240
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 63, y: 0.75, z: 14.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_241
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 68, y: 0.75, z: -5.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_242
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 68, y: 0.75, z: -1.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_243
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 68, y: 0.75, z: 2.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_244
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 68, y: 0.75, z: 6.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_245
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 68, y: 0.75, z: 10.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_246
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 68, y: 0.75, z: 14.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_247
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 73, y: 0.75, z: -5.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_248
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 73, y: 0.75, z: -1.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_249
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 73, y: 0.75, z: 2.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_250
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 73, y: 0.75, z: 6.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_251
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 73, y: 0.75, z: 10.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_252
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 73, y: 0.75, z: 14.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_253
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 78, y: 0.75, z: -5.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_254
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 78, y: 0.75, z: -1.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_255
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 78, y: 0.75, z: 2.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_256
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 78, y: 0.75, z: 6.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_257
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 78, y: 0.75, z: 10.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_258
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 78, y: 0.75, z: 14.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_259
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 83, y: 0.75, z: -5.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_260
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 83, y: 0.75, z: -1.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_261
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 83, y: 0.75, z: 2.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_262
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 83, y: 0.75, z: 6.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_263
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 83, y: 0.75, z: 10.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_264
+    section: 2
+    prefab: {fileID: 4478532629527660439, guid: 7288d32472020456cb63b175f8d5acd5, type: 3}
+    position: {x: 83, y: 0.75, z: 14.5}
+    yaw: 0
+    upgradeKey: butcher_storage
+  - id: obj_265
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 58, y: 0.75, z: 26.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_266
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 58, y: 0.75, z: 32.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_267
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 58, y: 0.75, z: 38.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_268
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 58, y: 0.75, z: 44.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_269
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 63, y: 0.75, z: 26.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_270
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 63, y: 0.75, z: 32.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_271
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 63, y: 0.75, z: 38.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_272
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 63, y: 0.75, z: 44.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_273
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 68, y: 0.75, z: 26.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_274
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 68, y: 0.75, z: 32.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_275
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 68, y: 0.75, z: 38.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_276
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 68, y: 0.75, z: 44.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_277
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 73, y: 0.75, z: 26.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_278
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 73, y: 0.75, z: 32.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_279
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 73, y: 0.75, z: 38.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_280
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 73, y: 0.75, z: 44.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_281
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 78, y: 0.75, z: 26.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_282
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 78, y: 0.75, z: 32.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_283
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 78, y: 0.75, z: 38.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_284
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 78, y: 0.75, z: 44.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_285
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 83, y: 0.75, z: 26.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_286
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 83, y: 0.75, z: 32.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_287
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 83, y: 0.75, z: 38.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_288
+    section: 2
+    prefab: {fileID: 1614732351031572617, guid: b5897caa277c447339bf7da8c441aced, type: 3}
+    position: {x: 83, y: 0.75, z: 44.5}
+    yaw: 0
+    upgradeKey: butcher_equipment
+  - id: obj_289
+    section: 4
+    prefab: {fileID: 8993280787652743629, guid: a4c395a052e0d4cda8c812d2cb625724, type: 3}
+    position: {x: 26, y: 0.75, z: 42.5}
+    yaw: 0
+    upgradeKey: deli_storage
+  - id: obj_290
+    section: 4
+    prefab: {fileID: 8993280787652743629, guid: a4c395a052e0d4cda8c812d2cb625724, type: 3}
+    position: {x: 26, y: 0.75, z: 46.5}
+    yaw: 0
+    upgradeKey: deli_storage
+  - id: obj_291
+    section: 4
+    prefab: {fileID: 8993280787652743629, guid: a4c395a052e0d4cda8c812d2cb625724, type: 3}
+    position: {x: 26, y: 0.75, z: 50.5}
+    yaw: 0
+    upgradeKey: deli_storage
+  - id: obj_292
+    section: 4
+    prefab: {fileID: 8993280787652743629, guid: a4c395a052e0d4cda8c812d2cb625724, type: 3}
+    position: {x: 31, y: 0.75, z: 42.5}
+    yaw: 0
+    upgradeKey: deli_storage
+  - id: obj_293
+    section: 4
+    prefab: {fileID: 8993280787652743629, guid: a4c395a052e0d4cda8c812d2cb625724, type: 3}
+    position: {x: 31, y: 0.75, z: 46.5}
+    yaw: 0
+    upgradeKey: deli_storage
+  - id: obj_294
+    section: 4
+    prefab: {fileID: 8993280787652743629, guid: a4c395a052e0d4cda8c812d2cb625724, type: 3}
+    position: {x: 31, y: 0.75, z: 50.5}
+    yaw: 0
+    upgradeKey: deli_storage
+  - id: obj_295
+    section: 4
+    prefab: {fileID: 8993280787652743629, guid: a4c395a052e0d4cda8c812d2cb625724, type: 3}
+    position: {x: 36, y: 0.75, z: 42.5}
+    yaw: 0
+    upgradeKey: deli_storage
+  - id: obj_296
+    section: 4
+    prefab: {fileID: 8993280787652743629, guid: a4c395a052e0d4cda8c812d2cb625724, type: 3}
+    position: {x: 36, y: 0.75, z: 46.5}
+    yaw: 0
+    upgradeKey: deli_storage
+  - id: obj_297
+    section: 4
+    prefab: {fileID: 8993280787652743629, guid: a4c395a052e0d4cda8c812d2cb625724, type: 3}
+    position: {x: 36, y: 0.75, z: 50.5}
+    yaw: 0
+    upgradeKey: deli_storage
+  - id: obj_298
+    section: 4
+    prefab: {fileID: 8094834415146565105, guid: 2ea7cd5f4fafe41c3a8f4b04c42a3922, type: 3}
+    position: {x: 26, y: 0.75, z: 58.5}
+    yaw: 0
+    upgradeKey: deli_equipment
+  - id: obj_299
+    section: 4
+    prefab: {fileID: 8094834415146565105, guid: 2ea7cd5f4fafe41c3a8f4b04c42a3922, type: 3}
+    position: {x: 26, y: 0.75, z: 62.5}
+    yaw: 0
+    upgradeKey: deli_equipment
+  - id: obj_300
+    section: 4
+    prefab: {fileID: 8094834415146565105, guid: 2ea7cd5f4fafe41c3a8f4b04c42a3922, type: 3}
+    position: {x: 26, y: 0.75, z: 66.5}
+    yaw: 0
+    upgradeKey: deli_equipment
+  - id: obj_301
+    section: 4
+    prefab: {fileID: 8094834415146565105, guid: 2ea7cd5f4fafe41c3a8f4b04c42a3922, type: 3}
+    position: {x: 31, y: 0.75, z: 58.5}
+    yaw: 0
+    upgradeKey: deli_equipment
+  - id: obj_302
+    section: 4
+    prefab: {fileID: 8094834415146565105, guid: 2ea7cd5f4fafe41c3a8f4b04c42a3922, type: 3}
+    position: {x: 31, y: 0.75, z: 62.5}
+    yaw: 0
+    upgradeKey: deli_equipment
+  - id: obj_303
+    section: 4
+    prefab: {fileID: 8094834415146565105, guid: 2ea7cd5f4fafe41c3a8f4b04c42a3922, type: 3}
+    position: {x: 31, y: 0.75, z: 66.5}
+    yaw: 0
+    upgradeKey: deli_equipment
+  - id: obj_304
+    section: 4
+    prefab: {fileID: 8094834415146565105, guid: 2ea7cd5f4fafe41c3a8f4b04c42a3922, type: 3}
+    position: {x: 36, y: 0.75, z: 58.5}
+    yaw: 0
+    upgradeKey: deli_equipment
+  - id: obj_305
+    section: 4
+    prefab: {fileID: 8094834415146565105, guid: 2ea7cd5f4fafe41c3a8f4b04c42a3922, type: 3}
+    position: {x: 36, y: 0.75, z: 62.5}
+    yaw: 0
+    upgradeKey: deli_equipment
+  - id: obj_306
+    section: 4
+    prefab: {fileID: 8094834415146565105, guid: 2ea7cd5f4fafe41c3a8f4b04c42a3922, type: 3}
+    position: {x: 36, y: 0.75, z: 66.5}
+    yaw: 0
+    upgradeKey: deli_equipment
+  - id: obj_307
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 59}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_308
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 62}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_309
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 65}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_310
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 68}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_311
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 71}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_312
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 74}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_313
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 77}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_314
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 80}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_315
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 83}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_316
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 86}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_317
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 89}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_318
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 92}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_319
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 95}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_320
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 98}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_321
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 101}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_322
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 104}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_323
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 107}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_324
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 110}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_325
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 113}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_326
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 116}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_327
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 119}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_328
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 122}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_329
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 125}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_330
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 128}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_331
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 131}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_332
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 134}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_333
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 137}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_334
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 140}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_335
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 143}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_336
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 146}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_337
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 149}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_338
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 152}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_339
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 155}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_340
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 158}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_341
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 161}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_342
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 164}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_343
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 167}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_344
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 170}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_345
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 173}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_346
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 176}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_347
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 179}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_348
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 182}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_349
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 185}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_350
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 188}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_351
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 191}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_352
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 194}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_353
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 57.5, y: 0.75, z: 197}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_370
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 59}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_371
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 62}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_372
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 65}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_373
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 68}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_374
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 71}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_375
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 74}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_376
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 77}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_377
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 80}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_378
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 83}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_379
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 86}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_380
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 89}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_381
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 92}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_382
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 95}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_383
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 98}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_384
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 101}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_385
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 104}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_386
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 107}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_387
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 110}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_388
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 113}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_389
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 116}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_390
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 119}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_391
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 122}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_392
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 125}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_393
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 128}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_394
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 131}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_395
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 134}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_396
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 137}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_397
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 140}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_398
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 143}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_399
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 146}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_400
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 149}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_401
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 152}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_402
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 155}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_403
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 158}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_404
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 161}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_405
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 164}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_406
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 167}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_407
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 170}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_408
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 173}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_409
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 176}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_410
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 179}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_411
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 182}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_412
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 185}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_413
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 188}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_414
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 191}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_415
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 194}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_416
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 61.5, y: 0.75, z: 197}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_433
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 59}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_434
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 62}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_435
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 65}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_436
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 68}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_437
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 71}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_438
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 74}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_439
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 77}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_440
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 80}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_441
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 83}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_442
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 86}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_443
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 89}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_444
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 92}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_445
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 95}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_446
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 98}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_447
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 101}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_448
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 104}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_449
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 107}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_450
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 110}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_451
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 113}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_452
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 116}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_453
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 119}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_454
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 122}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_455
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 125}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_456
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 128}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_457
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 131}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_458
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 134}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_459
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 137}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_460
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 140}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_461
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 143}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_462
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 146}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_463
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 149}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_464
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 152}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_465
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 155}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_466
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 158}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_467
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 161}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_468
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 164}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_469
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 167}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_470
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 170}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_471
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 173}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_472
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 176}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_473
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 179}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_474
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 182}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_475
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 185}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_476
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 188}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_477
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 191}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_478
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 194}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_479
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 65.5, y: 0.75, z: 197}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_496
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 59}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_497
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 62}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_498
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 65}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_499
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 68}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_500
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 71}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_501
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 74}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_502
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 77}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_503
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 80}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_504
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 83}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_505
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 86}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_506
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 89}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_507
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 92}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_508
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 95}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_509
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 98}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_510
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 101}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_511
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 104}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_512
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 107}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_513
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 110}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_514
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 113}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_515
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 116}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_516
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 119}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_517
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 122}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_518
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 125}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_519
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 128}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_520
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 131}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_521
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 134}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_522
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 137}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_523
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 140}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_524
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 143}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_525
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 146}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_526
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 149}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_527
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 152}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_528
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 155}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_529
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 158}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_530
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 161}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_531
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 164}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_532
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 167}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_533
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 170}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_534
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 173}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_535
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 176}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_536
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 179}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_537
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 182}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_538
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 185}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_539
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 188}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_540
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 191}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_541
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 194}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_542
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 69.5, y: 0.75, z: 197}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_559
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 59}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_560
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 62}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_561
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 65}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_562
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 68}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_563
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 71}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_564
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 74}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_565
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 77}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_566
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 80}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_567
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 83}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_568
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 86}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_569
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 89}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_570
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 92}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_571
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 95}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_572
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 98}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_573
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 101}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_574
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 104}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_575
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 107}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_576
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 110}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_577
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 113}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_578
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 116}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_579
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 119}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_580
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 122}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_581
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 125}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_582
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 128}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_583
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 131}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_584
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 134}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_585
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 137}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_586
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 140}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_587
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 143}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_588
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 146}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_589
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 149}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_590
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 152}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_591
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 155}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_592
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 158}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_593
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 161}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_594
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 164}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_595
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 167}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_596
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 170}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_597
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 173}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_598
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 176}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_599
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 179}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_600
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 182}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_601
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 185}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_602
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 188}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_603
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 191}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_604
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 194}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_605
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 73.5, y: 0.75, z: 197}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_622
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 59}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_623
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 62}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_624
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 65}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_625
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 68}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_626
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 71}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_627
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 74}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_628
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 77}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_629
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 80}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_630
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 83}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_631
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 86}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_632
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 89}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_633
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 92}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_634
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 95}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_635
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 98}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_636
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 101}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_637
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 104}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_638
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 107}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_639
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 110}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_640
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 113}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_641
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 116}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_642
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 119}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_643
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 122}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_644
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 125}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_645
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 128}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_646
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 131}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_647
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 134}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_648
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 137}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_649
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 140}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_650
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 143}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_651
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 146}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_652
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 149}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_653
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 152}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_654
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 155}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_655
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 158}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_656
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 161}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_657
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 164}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_658
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 167}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_659
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 170}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_660
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 173}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_661
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 176}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_662
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 179}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_663
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 182}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_664
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 185}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_665
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 188}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_666
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 191}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_667
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 194}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_668
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 77.5, y: 0.75, z: 197}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_685
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 59}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_686
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 62}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_687
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 65}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_688
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 68}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_689
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 71}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_690
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 74}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_691
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 77}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_692
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 80}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_693
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 83}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_694
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 86}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_695
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 89}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_696
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 92}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_697
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 95}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_698
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 98}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_699
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 101}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_700
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 104}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_701
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 107}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_702
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 110}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_703
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 113}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_704
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 116}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_705
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 119}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_706
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 122}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_707
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 125}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_708
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 128}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_709
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 131}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_710
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 134}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_711
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 137}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_712
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 140}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_713
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 143}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_714
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 146}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_715
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 149}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_716
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 152}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_717
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 155}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_718
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 158}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_719
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 161}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_720
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 164}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_721
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 167}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_722
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 170}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_723
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 173}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_724
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 176}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_725
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 179}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_726
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 182}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_727
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 185}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_728
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 188}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_729
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 191}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_730
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 194}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_731
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 81.5, y: 0.75, z: 197}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_748
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 59}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_749
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 62}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_750
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 65}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_751
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 68}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_752
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 71}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_753
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 74}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_754
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 77}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_755
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 80}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_756
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 83}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_757
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 86}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_758
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 89}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_759
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 92}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_760
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 95}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_761
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 98}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_762
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 101}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_763
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 104}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_764
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 107}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_765
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 110}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_766
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 113}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_767
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 116}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_768
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 119}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_769
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 122}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_770
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 125}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_771
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 128}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_772
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 131}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_773
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 134}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_774
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 137}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_775
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 140}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_776
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 143}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_777
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 146}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_778
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 149}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_779
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 152}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_780
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 155}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_781
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 158}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_782
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 161}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_783
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 164}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_784
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 167}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_785
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 170}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_786
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 173}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_787
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 176}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_788
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 179}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_789
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 182}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_790
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 185}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_791
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 188}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_792
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 191}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_793
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 194}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_794
+    section: 1
+    prefab: {fileID: 6207335010356075106, guid: 5895aa05361314b698b7065030ecfd88, type: 3}
+    position: {x: 85.5, y: 0.75, z: 197}
+    yaw: 90
+    upgradeKey: storage_shelf_0
+  - id: obj_871
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -5.5, y: 0.75, z: 200.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_872
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -1.5, y: 0.75, z: 200.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_873
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -5.5, y: 0.75, z: 216.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
+  - id: obj_874
+    section: 6
+    prefab: {fileID: 520549011193938111, guid: d97346e9b7b6049419c0ef7d3640796f, type: 3}
+    position: {x: -1.5, y: 0.75, z: 216.5}
+    yaw: 0
+    upgradeKey: alcohol_storage
